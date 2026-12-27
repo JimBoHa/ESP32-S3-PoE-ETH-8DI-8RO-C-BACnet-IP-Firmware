@@ -19,7 +19,7 @@
   },
   "devDependencies": {
     "@playwright/test": "1.63.0",
-    "vite": "8.2.2"
+    "vite": "8.4.6"
   },
   "license": "0BSD"
 }
